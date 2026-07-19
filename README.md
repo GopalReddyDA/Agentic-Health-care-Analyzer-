@@ -71,132 +71,16 @@ Final Health Report
 
 ---
 
-## 📷 Application Preview
+## Application Preview ()
 
-### Blood Work Analyzer Dashboard
-
-* Paste a blood report into the application.
-* Click **Analyze**.
-* AI generates:
-
-  * Health Summary
-  * Personalized Indian Diet Plan
-
-> *(Add your project screenshot here)*
-
----
-
-## 📂 Project Structure
-
-```text
-agentic-blood-work-analyzer/
-│
-├── app.py
-├── prompts/
-├── agents/
-├── utils/
-├── assets/
-├── .env
-├── pyproject.toml
-├── requirements.txt
-└── README.md
-```
-
----
-
-## ⚙️ Installation
-
-### Clone Repository
-
-```bash
-git clone https://github.com/yourusername/agentic-blood-work-analyzer.git
-```
-
-### Navigate to Project
-
-```bash
-cd agentic-blood-work-analyzer
-```
-
-### Install Dependencies
-
-```bash
-uv sync
-```
-
-### Create Environment File
-
-Create a `.env` file in the project root.
-
-```env
-GOOGLE_API_KEY=YOUR_GOOGLE_API_KEY
-```
 
 ### Run the Application
-
-```bash
 uv run streamlit run app.py
-```
 
 
 
-## Example Workflow
 
-```text
-Input:
-Blood Test Report
 
-↓
-
-Extraction Agent
-
-Hemoglobin → Normal
-LDL → High
-HDL → Low
-Triglycerides → High
-
-↓
-
-Health Analysis Agent
-
-High cholesterol detected.
-Increased cardiovascular risk.
-Lifestyle changes recommended.
-
-↓
-
-Diet Recommendation Agent
-
-Foods to Eat
-• Oats
-• Green Vegetables
-• Fruits
-• Dal
-• Brown Rice
-
-Foods to Avoid
-• Fried Foods
-• Sugary Drinks
-• Processed Foods
-
-↓
-
-```
-
----
-
-## Future Enhancements
-
-* PDF Blood Report Upload
-* OCR Support for Scanned Reports
-* Health Risk Score
-* Exercise Recommendations
-* AI Medical Chatbot
-* Health Report History
-* Download PDF Reports
-* Multi-language Support
-
----
 
 ## Disclaimer
 
