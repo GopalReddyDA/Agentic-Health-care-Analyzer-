@@ -2,7 +2,7 @@
 
 An AI-powered Blood Work Analyzer built using **Python**, **LangChain**, **Google Gemini**, and **Streamlit**. This application uses an **Agentic AI workflow** to analyze blood test reports, identify abnormal blood parameters, generate an easy-to-understand health summary, and recommend a personalized Indian diet plan.
 
-[Application Preview] (https://github.com/GopalReddyDA/Agentic-Health-care-Analyzer-/blob/main/Blood%20Work%20Analysis%20project%20using%20Agentic%20%26%20LangChain.png)
+![Application Preview](https://github.com/GopalReddyDA/Agentic-Health-care-Analyzer-/blob/main/Blood%20Work%20Analysis%20project%20using%20Agentic%20%26%20LangChain.png)
 
 ## Features :
 * Analyze blood test reports
